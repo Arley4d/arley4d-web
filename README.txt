@@ -14,3 +14,7 @@ No es necesario publicar nada todavía. Esta carpeta se puede revisar localmente
 8. Remote Gamepad actualizado con icono real y 5 capturas reales de Google Play aportadas por el usuario.
 
 9. Home actualizada: icono de Windows en la cabecera, eliminada la sección de ecosistema marcada por el usuario y nueva página de privacidad separada por app.
+
+10. La contraseña de la descarga alternativa de Windows (DigiStorage) se muestra también junto a los botones principales.
+
+10. Windows: aclarado que solo los servicios Cloud son de pago (24 h gratis, después 2,99 €/año) y que no son necesarios para jugar.
